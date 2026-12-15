@@ -1,20 +1,47 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Aerial Defence — Decision Support
 
-# Run and deploy your AI Studio app
+A simulated, defensive-only command-centre dashboard concept exploring AI-assisted decision support, explainable prioritisation and human review in an air-defence context.
 
-This contains everything you need to run your app locally.
+The project is a visual software prototype. It is not an operational defence system and must not be used to direct real-world weapons, targeting or engagement decisions.
 
-View your app in AI Studio: https://ai.studio/apps/66b5a0e0-89fb-4bae-87a5-0abf384d4302
+## Project intent
 
-## Run Locally
+- Present a command-centre style dashboard.
+- Explore AI-assisted prioritisation as a decision-support concept.
+- Keep human verification central to the workflow.
+- Communicate simulated status and analysis through a dark, data-oriented interface.
 
-**Prerequisites:**  Node.js
+The repository metadata identifies this as a simulated defensive-only dashboard. Specific capabilities should be verified in the application source; no real-world targeting or weapon-control capability is claimed here.
 
+## Technology
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- React 19
+- TypeScript
+- Vite
+- Recharts
+- Lucide React
+- Google GenAI SDK dependency
+
+## Run locally
+
+Prerequisites: Node.js and npm.
+
+~~~bash
+git clone https://github.com/eswarc440-lgtm/aerial-defense.git
+cd aerial-defense
+npm install
+npm run dev
+~~~
+
+Create a local environment file only if required by the current source. Never commit API keys or credentials. Verify that secrets are not already tracked before relying on .gitignore protection.
+
+## Build
+
+~~~bash
+npm run build
+npm run preview
+~~~
+
+## Responsible-use note
+
+This is a simulated software demonstration for interface and AI decision-support exploration. It is not validated for real-world safety-critical use.
